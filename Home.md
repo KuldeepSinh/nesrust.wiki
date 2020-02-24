@@ -6,4 +6,5 @@ Date : Feb 17, 2020.
 1. Created this project on GitHub.
 2. Also, setup a build-action (github workflow) for the project.
 3. It contains GitHub Pages too.
+4. [Famicom Party] (https://book.famicom.party/) is a good book to start with.
 4. Started reading [NesDoc](http://nesdev.com/NESDoc.pdf)
